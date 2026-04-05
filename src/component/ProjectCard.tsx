@@ -302,6 +302,39 @@ const Projects = () => {
               Showcasing creative visual solutions across branding, UI/UX, and digital media
             </p>
 
+            <div style={{ marginBottom: '2rem' }}>
+              <a
+                  href="/graphic-design"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.5rem',
+                    background: 'linear-gradient(135deg, #4299e1, #9f7aea)',
+                    color: 'white',
+                    padding: '0.75rem 1.5rem',
+                    borderRadius: '14px',
+                    textDecoration: 'none',
+                    fontSize: '0.95rem',
+                    fontWeight: '600',
+                    boxShadow: '0 10px 25px rgba(66, 153, 225, 0.25)',
+                    transition: 'all 0.3s ease'
+                  }}
+                  onMouseEnter={(e) => {
+                    const target = e.target as HTMLElement;
+                    target.style.transform = 'translateY(-2px)';
+                    target.style.boxShadow = '0 14px 30px rgba(66, 153, 225, 0.35)';
+                  }}
+                  onMouseLeave={(e) => {
+                    const target = e.target as HTMLElement;
+                    target.style.transform = 'translateY(0)';
+                    target.style.boxShadow = '0 10px 25px rgba(66, 153, 225, 0.25)';
+                  }}
+              >
+                Open Graphic Design Portfolio
+                <span style={{ fontSize: '1.1rem' }}>→</span>
+              </a>
+            </div>
+
             <div style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 180px), 1fr))',

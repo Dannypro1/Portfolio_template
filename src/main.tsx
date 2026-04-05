@@ -1,7 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import './index.css'
 import App from './App.tsx'
+import GraphicDesignPage from './pages/GraphicDesignPage.tsx'
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker
@@ -12,6 +14,11 @@ if ('serviceWorker' in navigator) {
 }
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<App />} />
+        <Route path="/graphic-design" element={<GraphicDesignPage />} />
+      </Routes>
+    </BrowserRouter>
   </StrictMode>,
 )
