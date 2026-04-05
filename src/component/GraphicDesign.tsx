@@ -120,7 +120,6 @@ const GraphicDesign = () => {
             <div className={`gd-grid ${gallery.id !== 'posters' ? 'gd-grid--contain' : ''}`}>
               {gallery.files.map((file) => {
                 const src = fileUrl(gallery.folder, file);
-                const liked = likes[src];
                 return (
                   <div key={file} className="gd-item">
                     <button
