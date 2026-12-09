@@ -1,10 +1,12 @@
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
 import './home.css';
 import { Cover } from './Covers';
 import { CERTIFICATIONS, FAQ, GREETINGS, PROFILE, SERVICES, SOCIALS, STATS, TIMELINE, WORKS, type Work } from './data';
 
 const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const year = new Date().getFullYear();
+/** Each project's dark-mode cover colour; light mode switches covers to white in home.css. */
+const coverBg = (bg: string) => ({ '--cover-dark': bg }) as CSSProperties;
 
 /* ---------------- Preloader: cycles greetings once per session ---------------- */
 function Preloader({ onDone }: { onDone: () => void }) {
@@ -256,7 +258,7 @@ export default function Home() {
               {securityWorks.map(w => (
                 <article key={w.title} className={`work-item span-${w.span}${w.offset ? ' offset' : ''}`}>
                   <button type="button" className="work-link" onClick={() => setOpenWork(w)} aria-haspopup="dialog">
-                    <div className="card-reveal work-cover" style={{ aspectRatio: w.ratio, background: w.bg }}>
+                    <div className="card-reveal work-cover" style={{ aspectRatio: w.ratio, ...coverBg(w.bg) }}>
                       <div className="cover">{w.image ? <img src={w.image} alt="" loading="lazy" /> : <Cover kind={w.cover} />}</div>
                       <span className="view">Read the case study</span>
                     </div>
@@ -418,7 +420,7 @@ function ProjectDialog({ work, onClose }: { work: Work | null; onClose: () => vo
           <button type="button" className="round case-close" onClick={onClose} aria-label="Close case study">
             <svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true"><path d="M1 1l12 12M13 1 1 13" /></svg>
           </button>
-          <div className={`case-cover${work.image ? ' shot' : ''}`} style={{ background: work.bg }}>
+          <div className={`case-cover${work.image ? ' shot' : ''}`} style={coverBg(work.bg)}>
             {work.image ? <img src={work.image} alt={`Screenshot of ${work.title}`} /> : <Cover kind={work.cover} />}
           </div>
           <p className="mute sm">{work.meta}{work.year ? ` · ${work.year}` : ''}</p>
