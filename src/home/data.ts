@@ -113,7 +113,7 @@ export const WORKS: Work[] = [
     meta: 'Backend · HI Tech Ltd',
     year: '2023 –',
     cat: 'dev',
-    href: 'https://care.dannypro1.com/',
+    href: 'https://care-cfq992u5m-dannypro1s-projects.vercel.app/',
     summary: 'The backend of a web-based car-rental management system.',
     did: [
       'Built backend services and REST APIs with Node.js and Express.js.',
@@ -132,7 +132,7 @@ export const WORKS: Work[] = [
     title: 'EyeLens: online AI lens try-on',
     meta: 'Full-stack · DevsLab',
     cat: 'dev',
-    href: GITHUB,
+    href: 'https://opt-ai-sigma.vercel.app/',
     cta: 'See my work on GitHub',
     summary: 'An online lens try-on powered by AI. Built at DevsLab.',
     did: [],
@@ -156,6 +156,20 @@ export const WORKS: Work[] = [
     bg: '#2E4A10',
     cover: 'rutoms',
     image: '/projects/rutoms.png',
+  },
+  {
+    title: 'Integrova Website',
+    meta: 'Full-stack · Freelance',
+    cat: 'dev',
+    href: 'https://integrova.rw/',
+    summary: 'Explore support across tax, finance, risk and governance, procurement, business advisory, technology, research and training.',
+    did: [],
+    stack: ['NestJS', 'Next.js'],
+    span: 6,
+    offset: true,
+    ratio: '5 / 5',
+    bg: '#02234e',
+    cover: 'integrova'
   },
 ];
 
