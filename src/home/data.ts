@@ -169,7 +169,7 @@ export const WORKS: Work[] = [
     offset: true,
     ratio: '5 / 5',
     bg: '#02234e',
-    cover: 'integrova'
+    cover: 'eyelens'
   },
 ];
 
