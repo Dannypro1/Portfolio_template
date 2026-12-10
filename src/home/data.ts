@@ -131,6 +131,7 @@ export const WORKS: Work[] = [
   {
     title: 'EyeLens: online AI lens try-on',
     meta: 'Full-stack · DevsLab',
+    year: '2026 –',
     cat: 'dev',
     href: 'https://opt-ai-sigma.vercel.app/',
     cta: 'See my work on GitHub',
@@ -145,6 +146,7 @@ export const WORKS: Work[] = [
   {
     title: 'Rutoms for RITCO',
     meta: 'Full-stack · DevsLab',
+    year: '2026 –',
     cat: 'dev',
     href: 'https://rutoms.ritco.rw/',
     summary: 'RITCO Transport Operations: a live operations system for RITCO, built at DevsLab.',
@@ -160,6 +162,7 @@ export const WORKS: Work[] = [
   {
     title: 'Integrova Website',
     meta: 'Full-stack · Freelance',
+    year: '2026 –',
     cat: 'dev',
     href: 'https://integrova.rw/',
     summary: 'Explore support across tax, finance, risk and governance, procurement, business advisory, technology, research and training.',
